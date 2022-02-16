@@ -12,11 +12,11 @@
 
 **本システムを利用したビデオ教材作成の手順は次の通りとなります．**
 
-**Step1．** パワーポイントにナレーションを記述する．&#x20;
+**Step1．** [パワーポイントにナレーションを記述する](https://github.com/RCOSDP/GakuNinLMS-M-CMS/wiki/1.-STEP1%EF%BC%9A%E3%83%8A%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E8%A8%98%E8%BF%B0)．&#x20;
 
-**Step2．** パワーポイントをGithubにアップロードし音声合成ビデオに変換する．&#x20;
+**Step2．** [パワーポイントをGithubにアップロードし音声合成ビデオに変換する](https://github.com/RCOSDP/GakuNinLMS-M-CMS/wiki/2.-STEP2%EF%BC%9A%E3%83%93%E3%83%87%E3%82%AA%E3%81%AB%E5%A4%89%E6%8F%9B)．&#x20;
 
-**Step3．** CHiBi-CHiLOに登録する．
+**Step3．** [CHiBi-CHiLOに登録する](https://github.com/RCOSDP/GakuNinLMS-M-CMS/wiki/3.-STEP3%EF%BC%9ACHiBi-CHiLO%E3%81%AB%E7%99%BB%E9%8C%B2)．
 
 以下に，その概要を説明します．
 
