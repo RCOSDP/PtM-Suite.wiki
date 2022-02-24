@@ -1,3 +1,9 @@
+**最新のマニュアルは[こちら](https://docs.cccties.org/chilospeech/)**
+
+
+***
+
+
 # GakuNinLMS-LTI-MC対応 音声合成ビデオ作成システム
 
 このマニュアルは，[GakuNinLMS-LTI-MC](https://github.com/RCOSDP/GakuNinLMS-LTI-MC)（学認LMS-LTI対応マイクロコンテンツ，以下「CHiBi-CHiLO」）に対応した[音声合成ビデオ作成システム](https://github.com/RCOSDP/GakuNinLMS-M-CMS)（以下「本システム」）の利用法について記載したものです．
